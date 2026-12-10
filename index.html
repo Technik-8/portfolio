@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aniket Jadhav | ServiceNow Technical Consultant</title>
+<meta name="claude:search" content="Developer portfolio for a ServiceNow technical consultant. Green hero with a typing role line and a terminal window, a row of past employers, skills and services cards, filterable project cards that open in a pop-up, four numbered delivery steps, a stats band, an experience timeline, certification badges and a large footer.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout concept: a deep green hero with the name on one huge line, a typing role, and a code-window profile; a skills strip scrolls beneath it. Below sits a light body of filterable project cards, toolkit cards, a timeline and badges. */
+:root {
+  --bg: #f1f7f4;
+  --surface: #ffffff;
+  --fg: #0c2a2c;
+  --muted: #52696a;
+  --line: #d3e2dd;
+  --accent: #0b7a52;
+  --itsm: #0b708c;
+  --itsm-soft: #dcf1f6;
+  --itam: #8a5a00;
+  --itam-soft: #fbefd4;
+  --hero-1: #0a2b30;
+  --hero-2: #0d4640;
+  --hero-3: #136a4c;
+  --mint: #8ff5b8;
+  --hero-fg: #effaf5;
+  --hero-muted: #b3d2c9;
+  --font-display: "Space Grotesk", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #081416; --surface: #102124; --fg: #e3f1ee; --muted: #93b0ab; --line: #1d393b;
+    --accent: #6fe38f; --itsm: #6cc6e0; --itsm-soft: #123a46; --itam: #f2bb5c; --itam-soft: #3a2c0e; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #081416; --surface: #102124; --fg: #e3f1ee; --muted: #93b0ab; --line: #1d393b;
+  --accent: #6fe38f; --itsm: #6cc6e0; --itsm-soft: #123a46; --itam: #f2bb5c; --itam-soft: #3a2c0e; color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+h1, h2, h3, p { margin: 0; }
+h2, h3 { font-family: var(--font-display); line-height: 1.15; text-wrap: balance; }
+.mono { font-family: var(--font-mono); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+/* hero */
+.hero { position: relative; overflow: hidden; color: var(--hero-fg); background: linear-gradient(135deg, var(--hero-1) 0%, var(--hero-2) 55%, var(--hero-3) 100%); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 18px); padding-bottom: 56px; --mx: 70%; --my: 30%; }
+.hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(520px circle at var(--mx) var(--my), rgba(143,245,184,0.22), transparent 60%); pointer-events: none; }
+.hero .wrap { position: relative; display: flex; flex-direction: column; gap: 36px; }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+.mark { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; text-decoration: none; }
+.mark b { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; background: var(--mint); color: var(--hero-1); font-size: 0.9rem; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.links a { color: var(--hero-muted); text-decoration: none; font-size: 0.94rem; padding: 6px 12px; border-radius: 999px; }
+.links a:hover { color: var(--hero-fg); background: rgba(255,255,255,0.1); }
+.name { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.4rem, 9.4vw, 7.2rem); letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
+.typed-line { font-family: var(--font-mono); font-size: clamp(1rem, 2.6vw, 1.4rem); color: var(--mint); margin-top: 14px; min-height: 1.6em; }
+.typed-line .pre { color: var(--hero-muted); }
+.caret { display: inline-block; width: 0.55ch; height: 1.1em; background: var(--mint); vertical-align: -0.15em; margin-left: 2px; animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 36px; align-items: center; }
+.lede { font-size: 1.1rem; color: var(--hero-fg); max-width: 56ch; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn { font: inherit; font-weight: 600; font-size: 0.95rem; text-decoration: none; padding: 11px 20px; border-radius: 8px; border: 1.5px solid var(--mint); cursor: pointer; transition: transform .15s, background .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn.primary { background: var(--mint); color: var(--hero-1); }
+.btn.ghost { background: transparent; color: var(--mint); }
+.btn.ghost:hover { background: rgba(143,245,184,0.12); }
+
+.code { background: #061a1d; border: 1px solid rgba(143,245,184,0.25); border-radius: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.35); overflow: hidden; font-family: var(--font-mono); font-size: 0.86rem; }
+.code-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; background: #0a2428; border-bottom: 1px solid rgba(143,245,184,0.15); color: var(--hero-muted); font-size: 0.78rem; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #2f5a55; }
+.code-bar span:last-child { margin-left: 8px; }
+.code pre { margin: 0; padding: 16px 18px 20px; line-height: 1.75; color: #d5ece4; overflow-x: auto; }
+.code .ln { display: block; animation: type .4s both; }
+.k { color: #ff9d6e; } .s { color: #8ff5b8; } .n { color: #ffd479; } .c { color: #6e9a92; } .p { color: #8fd3f0; }
+@keyframes type { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding-top: 8px; }
+.stat { border-top: 1px solid rgba(143,245,184,0.3); padding-top: 14px; }
+.stat strong { display: block; font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1; color: var(--mint); font-variant-numeric: tabular-nums; }
+.stat span { color: var(--hero-muted); font-size: 0.9rem; }
+
+/* marquee */
+.strip { background: #061a1d; color: var(--hero-muted); overflow: hidden; border-bottom: 1px solid rgba(143,245,184,0.15); }
+.track { display: flex; width: max-content; animation: slide 46s linear infinite; }
+.strip:hover .track { animation-play-state: paused; }
+.track span { font-family: var(--font-mono); font-size: 0.85rem; padding: 14px 22px; white-space: nowrap; }
+.track span::before { content: "/"; color: var(--mint); margin-right: 22px; }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+/* sections */
+main > section { padding-block: 72px 0; scroll-margin-top: 16px; }
+main { padding-bottom: 80px; }
+.sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 24px; margin-bottom: 28px; }
+.sec-head h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em; }
+.sec-head .sub { color: var(--muted); margin-top: 6px; }
+.filter { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter button { font: inherit; font-weight: 600; font-size: 0.9rem; padding: 7px 16px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; transition: all .15s; }
+.filter button:hover { border-color: var(--accent); }
+.filter button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.filter button i { font-style: normal; opacity: 0.6; margin-left: 6px; font-weight: 500; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: 18px; }
+.card { background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 12px; cursor: pointer; transition: transform .2s, border-color .2s, box-shadow .2s; min-width: 0; animation: pop .35s both; }
+.card:hover, .card:focus-visible { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 14px 30px rgba(11,60,50,0.14); }
+@keyframes pop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.tag { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.05em; padding: 3px 10px; border-radius: 999px; background: var(--itsm-soft); color: var(--itsm); }
+.tag.itam { background: var(--itam-soft); color: var(--itam); }
+.go { font-family: var(--font-mono); color: var(--muted); transition: transform .2s, color .2s; }
+.card:hover .go { transform: translateX(5px); color: var(--accent); }
+.card h3 { font-size: 1.25rem; font-weight: 700; }
+.card p { color: var(--muted); font-size: 0.95rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+.chip { font-size: 0.8rem; padding: 2px 10px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); }
+
+dialog { width: min(640px, calc(100vw - 32px)); max-height: calc(100vh - 48px); border: 0; border-radius: 14px; padding: 0; background: var(--surface); color: var(--fg); box-shadow: 0 30px 80px rgba(0,0,0,0.4); }
+dialog::backdrop { background: rgba(4,20,22,0.65); backdrop-filter: blur(3px); }
+.dbody { padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 14px; }
+.dhead { display: flex; justify-content: space-between; align-items: center; }
+.x { font: inherit; font-size: 1.4rem; line-height: 1; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--line); background: none; color: var(--fg); cursor: pointer; }
+.x:hover { border-color: var(--accent); color: var(--accent); }
+dialog h3 { font-size: 1.6rem; }
+dialog p { color: var(--muted); }
+dialog ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+
+.tgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: 18px; }
+.tcard .chips { margin-top: 0; }
+.tcard { background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.tcard h3 { font-size: 1.05rem; color: var(--accent); }
+.tcard .chip { transition: background .15s, border-color .15s, transform .15s; }
+.tcard .chip:hover { background: var(--accent); color: var(--surface); border-color: var(--accent); transform: translateY(-2px); }
+
+.two { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 48px; }
+.tl { list-style: none; margin: 0; padding: 0 0 0 26px; border-left: 2px solid var(--line); display: flex; flex-direction: column; gap: 26px; }
+.tl li { position: relative; }
+.tl li::before { content: ""; position: absolute; left: -33px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--muted); }
+.tl li.now::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 0 var(--accent); animation: ping 2s infinite; }
+@keyframes ping { 70% { box-shadow: 0 0 0 10px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+.tl b { display: block; font-family: var(--font-display); font-size: 1.2rem; }
+.tl span { color: var(--muted); font-family: var(--font-mono); font-size: 0.85rem; }
+.badges { display: flex; flex-direction: column; gap: 12px; }
+.badge { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 14px 16px; transition: transform .2s, border-color .2s; }
+.badge:hover { transform: translateX(6px); border-color: var(--accent); }
+.badge svg { flex: none; width: 34px; height: 34px; color: var(--accent); }
+.badge b { display: block; font-weight: 600; line-height: 1.3; }
+.badge span { color: var(--muted); font-size: 0.85rem; }
+h2.small { font-family: var(--font-display); font-size: 1.8rem; letter-spacing: -0.02em; margin-bottom: 24px; }
+footer { color: var(--muted); font-size: 0.88rem; padding-block: 28px; border-top: 1px solid var(--line); }
+[hidden] { display: none !important; }
+
+@media (max-width: 860px) {
+  .hero-grid, .two { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+  .two { gap: 56px; }
+}
+@media (max-width: 560px) { .links a { padding: 6px 8px; font-size: 0.88rem; } .links { gap: 2px; } }
+@media (prefers-reduced-motion: reduce) {
+  .track, .caret, .tl li.now::before { animation: none; }
+  .code .ln, .card { animation: none; }
+  * { transition: none !important; }
+}
+
+.navbtn { background: var(--mint); color: var(--hero-1) !important; font-weight: 600; margin-left: 6px; }
+.navbtn:hover { background: #b6ffd2 !important; }
+.links { background: rgba(255,255,255,0.07); border: 1px solid rgba(143,245,184,0.18); border-radius: 999px; padding: 4px; align-items: center; }
+.term pre { min-height: 15.5em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.term .pr { color: var(--mint); }
+.term .out { color: #9fd0c4; }
+.term .caret { margin-left: 0; }
+.worked { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 32px; border-top: 1px solid rgba(143,245,184,0.25); padding-top: 22px; color: var(--hero-muted); }
+.worked b { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--hero-fg); opacity: 0.85; letter-spacing: -0.01em; }
+.svcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 18px; }
+.svc { background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px; min-width: 0; transition: transform .2s, border-color .2s, box-shadow .2s; }
+.svc:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 14px 30px rgba(11,60,50,0.14); }
+.svc h3 { font-size: 1.2rem; }
+.svc p { color: var(--muted); font-size: 0.95rem; }
+.svc .chips { margin-top: auto; padding-top: 4px; }
+.ico { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 10px; background: var(--hero-1); color: var(--mint); font-family: var(--font-mono); font-size: 0.8rem; font-weight: 500; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.steps li { border-top: 3px solid var(--accent); padding-top: 18px; display: flex; flex-direction: column; gap: 8px; }
+.steps .num { font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent); }
+.steps h3 { font-size: 1.3rem; }
+.steps p { color: var(--muted); font-size: 0.95rem; }
+.band { margin-top: 72px; background: linear-gradient(135deg, var(--hero-1) 0%, var(--hero-2) 60%, var(--hero-3) 100%); color: var(--hero-fg); padding-block: 48px; }
+.band .stats { padding-top: 0; }
+.band .stat strong { font-size: clamp(2.6rem, 6vw, 4.2rem); }
+.foot { margin-top: 80px; background: var(--hero-1); color: var(--hero-muted); padding-block: 48px 36px; border: 0; }
+.foot .big { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.4rem, 9vw, 6rem); letter-spacing: -0.04em; line-height: 1; color: var(--hero-fg); white-space: nowrap; }
+.foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(143,245,184,0.2); font-size: 0.92rem; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.foot a { color: var(--hero-muted); text-decoration: none; }
+.foot a:hover { color: var(--mint); }
+.ico-link { display: inline-flex; align-items: center; gap: 6px; }
+.foot { margin-top: 72px; padding-block: 24px; }
+.foot .foot-row { margin-top: 0; padding-top: 0; border-top: 0; }
+@media (max-width: 860px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .links { border-radius: 18px; } }
+@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } .navbtn { margin-left: 0; } }
+</style>
+</head>
+<body>
+
+
+<header class="hero" id="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Sections">
+      <a class="mark" href="#hero"><b>AJ</b><span>Aniket Jadhav</span></a>
+      <div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a class="ico-link" href="https://github.com/Technik-8" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a><a class="navbtn" href="#work">View my work</a></div>
+    </nav>
+    <div>
+      <h1 class="name">Aniket Jadhav</h1>
+      <p class="typed-line"><span class="pre">&gt; </span><span id="typed">ServiceNow Technical Consultant</span><span class="caret" aria-hidden="true"></span></p>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <p class="lede" id="summary" aria-live="polite"></p>
+        <div class="cta">
+          <a class="btn primary" href="#work">View my work</a>
+          <a class="btn ghost" href="#experience">Experience</a>
+        </div>
+      </div>
+      <div class="code term" aria-label="Profile summary as a terminal">
+        <div class="code-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>aniket@servicenow: ~</span></div>
+<pre><span class="ln" style="animation-delay:.2s"><span class="pr">$</span> whoami</span><span class="ln out" style="animation-delay:.5s">aniket-jadhav, technical consultant</span><span class="ln" style="animation-delay:.9s"><span class="pr">$</span> experience --years</span><span class="ln out" style="animation-delay:1.2s">it: 7   servicenow: 5</span><span class="ln" style="animation-delay:1.6s"><span class="pr">$</span> modules --list</span><span class="ln out" style="animation-delay:1.9s">ITSM   ITAM</span><span class="ln" style="animation-delay:2.3s"><span class="pr">$</span> git commit -m <span class="s">"deliver scalable, maintainable solutions"</span></span><span class="ln" style="animation-delay:2.7s"><span class="pr">$</span> <span class="caret" aria-hidden="true"></span></span></pre>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong data-count="7">7</strong><span>Years in IT</span></div>
+      <div class="stat"><strong data-count="5">5</strong><span>Years in ServiceNow</span></div>
+      <div class="stat"><strong data-count="8">8</strong><span>Projects</span></div>
+      <div class="stat"><strong data-count="4">4</strong><span>Certifications</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true">
+  <div class="track" id="track"></div>
+</div>
+
+<main class="wrap">
+  <section id="services" aria-labelledby="h-svc">
+    <div class="sec-head"><div><h2 id="h-svc">Skills and services</h2><p class="sub">What I build and run on the ServiceNow platform.</p></div></div>
+    <div class="svcs">
+      <div class="svc"><span class="ico">ITSM</span><h3>Service management</h3><p>Incident, Problem and Change Management, Service Catalog, request fulfillment and SLA management.</p><div class="chips"><span class="chip">Service Catalog</span><span class="chip">Record Producers</span><span class="chip">Approval Workflows</span><span class="chip">SLA</span></div></div>
+      <div class="svc"><span class="ico">ITAM</span><h3>Asset management</h3><p>Hardware and software asset lifecycle, stockrooms, license compliance and reconciliation.</p><div class="chips"><span class="chip">HAM</span><span class="chip">SAM</span><span class="chip">Normalization</span><span class="chip">Entitlements</span></div></div>
+      <div class="svc"><span class="ico">&lt;/&gt;</span><h3>Development and automation</h3><p>Server-side and client-side scripting, with Flow Designer automation.</p><div class="chips"><span class="chip">JavaScript</span><span class="chip">Business Rules</span><span class="chip">Client Scripts</span><span class="chip">Script Includes</span><span class="chip">UI Actions</span><span class="chip">GlideRecord</span><span class="chip">Flow Designer</span></div></div>
+      <div class="svc"><span class="ico">API</span><h3>Data and integration</h3><p>Data migration with Import Sets and Transform Maps, and REST integrations.</p><div class="chips"><span class="chip">Import Sets</span><span class="chip">Transform Maps</span><span class="chip">Scheduled Imports</span><span class="chip">REST Messages</span><span class="chip">Scripted REST APIs</span></div></div>
+      <div class="svc"><span class="ico">ACL</span><h3>Configuration and access</h3><p>Tables, forms and lists with UI and data policies, ACLs, roles and groups.</p><div class="chips"><span class="chip">Tables</span><span class="chip">Forms</span><span class="chip">UI Policies</span><span class="chip">Data Policies</span><span class="chip">ACLs</span><span class="chip">Roles</span></div></div>
+      <div class="svc"><span class="ico">RPT</span><h3>Reporting</h3><p>Reports and dashboards for asset lifecycle, inventory and compliance.</p><div class="chips"><span class="chip">Reports</span><span class="chip">Dashboards</span><span class="chip">Asset Lifecycle</span><span class="chip">Compliance</span></div></div>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="h-work">
+    <div class="sec-head">
+      <div><h2 id="h-work">Selected work</h2><p class="sub">Click a project for the details.</p></div>
+      <div class="filter" role="group" aria-label="Filter projects">
+        <button type="button" data-lens="full" aria-pressed="true">All<i></i></button>
+        <button type="button" data-lens="itsm" aria-pressed="false">ITSM<i></i></button>
+        <button type="button" data-lens="itam" aria-pressed="false">ITAM<i></i></button>
+      </div>
+    </div>
+    <div class="cards" id="cards">
+      <article class="card" data-lens="itsm" tabindex="0" role="button" aria-label="Open details for ITSM Administration and Development">
+        <div class="card-top"><span class="tag">ITSM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>ITSM Administration and Development</h3>
+        <p>Administration, configuration, customization and production support across the ITSM modules.</p>
+        <div class="chips"><span class="chip">Incident, Problem, Change</span><span class="chip">Business Rules</span><span class="chip">Client Scripts</span><span class="chip">SLA</span><span class="chip">Update Sets</span></div>
+        <div class="more" hidden><ul><li>Administered Users, Groups, Roles, Forms, Views, Modules and Application Menus.</li><li>Configured and customized Incident, Problem and Change Management.</li><li>Built Business Rules, Client Scripts, UI Policies and Data Policies for business requirements.</li><li>Configured Assignment Rules, Notifications, Approvals and SLA-related functionality.</li><li>Created and maintained Service Catalog items and request fulfillment workflows.</li><li>Moved configuration between instances with Update Sets and handled production support.</li><li>Supported Now Assist adoption by configuring plugins, roles and form and view changes that expose AI summaries to agents.</li></ul></div>
+      </article>
+      <article class="card" data-lens="itsm" tabindex="0" role="button" aria-label="Open details for Service Catalog and Workflow Automation">
+        <div class="card-top"><span class="tag">ITSM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>Service Catalog and Workflow Automation</h3>
+        <p>Designed and automated catalog items, request fulfillment and approval processes.</p>
+        <div class="chips"><span class="chip">Service Catalog</span><span class="chip">Record Producers</span><span class="chip">Flow Designer</span><span class="chip">Catalog UI Policies</span><span class="chip">ACLs</span></div>
+        <div class="more" hidden><ul><li>Designed Service Catalog items, Record Producers, Variables, Variable Sets and Catalog UI Policies.</li><li>Built catalog workflows and Flow Designer flows for fulfillment and approvals.</li><li>Configured approval rules, assignment logic, notifications and fulfillment activities.</li><li>Automated notifications for request creation, approval, rejection and completion.</li><li>Configured ACLs and role-based access for catalog and application data.</li></ul></div>
+      </article>
+      <article class="card" data-lens="itsm" tabindex="0" role="button" aria-label="Open details for Data Migration and Integration">
+        <div class="card-top"><span class="tag">ITSM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>Data Migration and Integration</h3>
+        <p>Data migration and REST-based integration between ServiceNow and external applications.</p>
+        <div class="chips"><span class="chip">Import Sets</span><span class="chip">Transform Maps</span><span class="chip">Transform Scripts</span><span class="chip">REST Messages</span><span class="chip">Scheduled Imports</span></div>
+        <div class="more" hidden><ul><li>Migrated data using Data Sources, Import Sets, Transform Maps, Transform Scripts and Scheduled Imports.</li><li>Designed transformation logic to validate, transform and load data into ServiceNow tables.</li><li>Configured REST Messages and integration components for external applications.</li><li>Ran integration testing and troubleshot data and API issues.</li><li>Supported data reconciliation, migration validation and defect resolution.</li></ul></div>
+      </article>
+      <article class="card" data-lens="itsm" tabindex="0" role="button" aria-label="Open details for ITSM Custom Application Development">
+        <div class="card-top"><span class="tag">ITSM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>ITSM Custom Application Development</h3>
+        <p>Custom ServiceNow applications built from business requirements.</p>
+        <div class="chips"><span class="chip">Custom Tables</span><span class="chip">Script Includes</span><span class="chip">Flow Designer</span><span class="chip">ACLs</span><span class="chip">Reference Qualifiers</span></div>
+        <div class="more" hidden><ul><li>Created custom Tables, Fields, Forms, Lists, Views, Modules and Application Menus.</li><li>Wrote server-side and client-side logic with Business Rules, Client Scripts, Script Includes and UI Actions.</li><li>Configured Reference Qualifiers and dynamic form behavior.</li><li>Implemented application-specific roles and ACLs.</li><li>Automated processes with Flow Designer and deployed with Update Sets after unit and functional testing.</li></ul></div>
+      </article>
+      <article class="card" data-lens="itsm" tabindex="0" role="button" aria-label="Open details for ITSM Support, Enhancement and Automation">
+        <div class="card-top"><span class="tag">ITSM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>ITSM Support, Enhancement and Automation</h3>
+        <p>Production support and enhancements for ITSM applications.</p>
+        <div class="chips"><span class="chip">Business Rules</span><span class="chip">Script Includes</span><span class="chip">Flow Designer</span><span class="chip">Notifications</span><span class="chip">Regression Testing</span></div>
+        <div class="more" hidden><ul><li>Analyzed incidents and service requests on application functionality and configuration.</li><li>Enhanced Incident, Problem, Change and Service Catalog processes.</li><li>Developed and modified Business Rules, Client Scripts, UI Policies, Script Includes, Notifications and Flows.</li><li>Investigated issues with ServiceNow debugging and platform logs.</li><li>Ran regression and functional testing and managed deployments through Update Sets.</li><li>Worked with stakeholders to understand requirements and propose solutions.</li></ul></div>
+      </article>
+      <article class="card" data-lens="itam" tabindex="0" role="button" aria-label="Open details for Hardware Asset Management Implementation">
+        <div class="card-top"><span class="tag itam">ITAM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>Hardware Asset Management Implementation</h3>
+        <p>Hardware asset management configured and customized across the full hardware lifecycle.</p>
+        <div class="chips"><span class="chip">Asset Lifecycle</span><span class="chip">Stockrooms</span><span class="chip">Flow Designer</span><span class="chip">Import Sets</span><span class="chip">Dashboards</span></div>
+        <div class="more" hidden><ul><li>Worked the lifecycle from procurement, receiving and deployment to transfer, repair, retirement and disposal.</li><li>Configured asset models, model categories, vendors, stockrooms and consumable assets.</li><li>Supported stockroom operations, inventory tracking, allocation, check-in and check-out, and inventory audits.</li><li>Automated lifecycle stages, approvals and notifications with Flow Designer and Business Rules.</li><li>Migrated asset data using Import Sets and Transform Maps.</li><li>Built reports and dashboards for utilization, lifecycle status, warranty and inventory accuracy.</li></ul></div>
+      </article>
+      <article class="card" data-lens="itam" tabindex="0" role="button" aria-label="Open details for Software Asset Management Implementation">
+        <div class="card-top"><span class="tag itam">ITAM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>Software Asset Management Implementation</h3>
+        <p>Software asset management configured to track licenses and installations and to reconcile compliance.</p>
+        <div class="chips"><span class="chip">License Reconciliation</span><span class="chip">Normalization</span><span class="chip">Entitlements</span><span class="chip">Flow Designer</span><span class="chip">Dashboards</span></div>
+        <div class="more" hidden><ul><li>Managed software entitlements and mapped them to software models.</li><li>Supported software normalization to standardize publisher, product and version data.</li><li>Ran license reconciliation to find compliance gaps and unused licenses.</li><li>Imported entitlement data with Import Sets and Transform Maps.</li><li>Automated software requests and approvals with Flow Designer.</li><li>Built compliance and software usage reports and dashboards.</li></ul></div>
+      </article>
+      <article class="card" data-lens="itam" tabindex="0" role="button" aria-label="Open details for Hardware Asset Management Support and Enhancements">
+        <div class="card-top"><span class="tag itam">ITAM</span><span class="go" aria-hidden="true">&rarr;</span></div>
+        <h3>Hardware Asset Management Support and Enhancements</h3>
+        <p>Day-to-day hardware asset operations and enhancements.</p>
+        <div class="chips"><span class="chip">Asset Records</span><span class="chip">Inventory Audits</span><span class="chip">Flow Designer</span><span class="chip">Transform Maps</span><span class="chip">UAT</span></div>
+        <div class="more" hidden><ul><li>Maintained hardware asset records, asset states and model data to improve inventory accuracy.</li><li>Supported asset requests, allocation, transfers, returns and retirement.</li><li>Assisted with stockroom management, inventory tracking and audits.</li><li>Enhanced Flow Designer workflows, approvals and notifications for asset processes.</li><li>Troubleshot production issues and data inconsistencies, and supported testing and UAT.</li></ul></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="h-proc">
+    <div class="sec-head"><div><h2 id="h-proc">How I deliver</h2><p class="sub">From a business requirement to a tested release.</p></div></div>
+    <ol class="steps">
+      <li><span class="num">01</span><h3>Requirements</h3><p>Working with stakeholders to understand requirements and propose solutions.</p></li>
+      <li><span class="num">02</span><h3>Design</h3><p>Technical design covering configuration, scripting and automation.</p></li>
+      <li><span class="num">03</span><h3>Build</h3><p>Development with Business Rules, Client Scripts, Script Includes and Flow Designer.</p></li>
+      <li><span class="num">04</span><h3>Test and deploy</h3><p>Functional, regression and integration testing, UAT support and release through Update Sets.</p></li>
+    </ol>
+  </section>
+  <section class="two" aria-label="Experience and certifications">
+    <div id="experience">
+      <h2 class="small">Experience</h2>
+      <ul class="tl">
+        <li class="now"><b>Kinsfolk Technology Pvt Ltd</b><span>Sep 2026 to present</span></li>
+        <li><b>LTM Limited</b><span>Apr 2022 to Aug 2026</span></li>
+        <li><b>Trigya Technologies Pvt Ltd</b><span>Jun 2019 to Apr 2022</span></li>
+      </ul>
+    </div>
+    <div id="certifications">
+      <h2 class="small">Certifications</h2>
+      <div class="badges">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.8 2.8L16.5 9"/></svg><div><b>Flow Designer</b><span>Micro-Certification</span></div></div>
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.8 2.8L16.5 9"/></svg><div><b>ServiceNow Administration Fundamentals</b><span>Micro-Certification</span></div></div>
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.8 2.8L16.5 9"/></svg><div><b>Now Assist Executive</b><span>Micro-Certification</span></div></div>
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.8 2.8L16.5 9"/></svg><div><b>Welcome to ServiceNow</b><span>Micro-Certification</span></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap"><div class="foot-row"><span>&copy; 2026 Aniket Jadhav</span><a href="#hero">Scroll to top &uarr;</a></div></div></footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="dbody">
+    <div class="dhead"><span class="tag" id="dTag"></span><button class="x" id="dClose" type="button" aria-label="Close">&times;</button></div>
+    <h3 id="dTitle"></h3>
+    <p id="dDesc"></p>
+    <ul id="dList"></ul>
+    <div class="chips" id="dChips"></div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var SUM = {
+    full: "ServiceNow Technical Consultant with 7 years of IT experience, including 5 years in ServiceNow Development and Administration across ITSM and ITAM (HAM, SAM). Experienced in ITSM implementation covering Incident, Problem and Change Management, Service Catalog, Request Fulfillment and SLA Management, along with custom applications, data migration using Import Sets and Transform Maps, and REST integrations. Applies ITIL and ServiceNow best practices to deliver scalable, maintainable solutions.",
+    itsm: "Technical Consultant specializing in ServiceNow Development and Administration, with over 7 years in the IT industry and 5 in ServiceNow. Has designed and implemented ITSM solutions, custom applications, workflow automation, data migration and REST integrations. Applies ITIL and ServiceNow best practices, and brings strong analytical and problem-solving skills to every engagement.",
+    itam: "ServiceNow Technical Consultant with 7 years of IT experience, 5 of them in ServiceNow, focused on IT Asset Management across Hardware Asset Management (HAM) and Software Asset Management (SAM). Experienced in asset lifecycle management, software license compliance and reconciliation, and process automation with Flow Designer. Skilled in data imports through Transform Maps, platform scripting and ITSM."
+  };
+
+  /* filter */
+  var cards = [].slice.call(document.querySelectorAll(".card"));
+  var btns = [].slice.call(document.querySelectorAll(".filter button"));
+  btns.forEach(function (b) {
+    var k = b.dataset.lens;
+    b.querySelector("i").textContent = cards.filter(function (c) { return k === "full" || c.dataset.lens === k; }).length;
+  });
+  function apply(key) {
+    if (!SUM[key]) key = "full";
+    document.getElementById("summary").textContent = SUM[key];
+    btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lens === key)); });
+    cards.forEach(function (c) {
+      var on = key === "full" || c.dataset.lens === key;
+      c.hidden = !on;
+      if (on) { c.style.animation = "none"; void c.offsetWidth; c.style.animation = ""; }
+    });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      apply(b.dataset.lens);
+      try { history.replaceState(null, "", b.dataset.lens === "full" ? location.pathname + location.search : "#" + b.dataset.lens); } catch (e) {}
+    });
+  });
+  window.addEventListener("hashchange", function () { var k = location.hash.replace("#", ""); if (SUM[k]) apply(k); });
+  var s0 = location.hash.replace("#", "");
+  apply(SUM[s0] ? s0 : "full");
+
+  /* project dialog */
+  var dlg = document.getElementById("dlg");
+  function openCard(c) {
+    var tag = c.querySelector(".tag");
+    var dTag = document.getElementById("dTag");
+    dTag.textContent = tag.textContent;
+    dTag.className = tag.className;
+    document.getElementById("dTitle").textContent = c.querySelector("h3").textContent;
+    document.getElementById("dDesc").textContent = c.querySelector("p").textContent;
+    document.getElementById("dList").innerHTML = c.querySelector(".more ul").innerHTML;
+    document.getElementById("dChips").innerHTML = c.querySelector(".chips").innerHTML;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  }
+  cards.forEach(function (c) {
+    c.addEventListener("click", function () { openCard(c); });
+    c.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openCard(c); } });
+  });
+  document.getElementById("dClose").addEventListener("click", function () { dlg.close ? dlg.close() : dlg.removeAttribute("open"); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg && dlg.close) dlg.close(); });
+
+  /* skills strip */
+  var skills = ["Flow Designer", "Business Rules", "Client Scripts", "Script Includes", "UI Actions", "GlideRecord", "Import Sets", "Transform Maps", "REST APIs", "Scripted REST APIs", "ACLs", "Update Sets", "Service Catalog", "CMDB", "HAM", "SAM", "ITSM", "App Engine Studio"];
+  var track = document.getElementById("track");
+  var html = skills.map(function (t) { return "<span>" + t + "</span>"; }).join("");
+  track.innerHTML = html + html;
+  if (reduce) { track.style.animation = "none"; track.parentNode.style.overflowX = "auto"; }
+
+  /* typing role */
+  var phrases = ["ServiceNow Technical Consultant", "ServiceNow Administrator", "ServiceNow Developer"];
+  var el = document.getElementById("typed"), pi = 0, ci = phrases[0].length, del = true;
+  if (!reduce) {
+    (function tick() {
+      var p = phrases[pi], wait = del ? 38 : 85;
+      if (!del && ci < p.length) { ci++; }
+      else if (!del) { del = true; return setTimeout(tick, 1700); }
+      else if (ci > 0) { ci--; }
+      else { del = false; pi = (pi + 1) % phrases.length; wait = 300; }
+      el.textContent = p.slice(0, ci);
+      setTimeout(tick, wait);
+    })();
+  }
+
+  /* count-up stats when scrolled into view */
+  var counters = document.querySelectorAll("[data-count]");
+  function run(n) {
+    var end = +n.dataset.count, t0 = null;
+    n.textContent = "0";
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min((ts - t0) / 1100, 1);
+      n.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if (!reduce && "IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { run(e.target); io.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    counters.forEach(function (n) { io.observe(n); });
+  }
+
+  /* hero spotlight follows the pointer */
+  var hero = document.getElementById("hero");
+  if (!reduce) {
+    hero.addEventListener("pointermove", function (e) {
+      var r = hero.getBoundingClientRect();
+      hero.style.setProperty("--mx", (e.clientX - r.left) + "px");
+      hero.style.setProperty("--my", (e.clientY - r.top) + "px");
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
